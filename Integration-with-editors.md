@@ -20,3 +20,29 @@ There are two extensions that allow integration with C3-LSP:
 
 A way to use the last version of C3-lsp while keeping syntax highlighting could be installing both extensions, disabling c3-lsp in **C3 extension** and enabling it in **C3 LSP Client extension**.  
 This way you use can use the specific lsp version you want 
+
+
+## Sublime Text
+
+The [LSP Package](https://packagecontrol.io/packages/LSP) can be configured to
+work with `c3-lsp`. Add the [syntax highlighting package](https://github.com/c3lang/editor-plugins/tree/main/sublime-text) and configure a LSP client in `Settings` -> `Package Settings` -> `LSP` -> `Settings` like the following:
+
+```yaml
+"clients": {
+    "c3-lsp": {
+      "enabled": true,
+      // The command line required to run the server.
+      "command": [
+        "c3-lsp",
+      ],
+
+      "selector": "source.c3",
+      "schemes": [
+        "file"
+      ],
+      "diagnostics_mode": "open_files",
+    }
+  }
+```
+
+The first element in the `command` array is the path to the `c3-lsp` executable.
