@@ -1,6 +1,7 @@
 C3-LSP can be used with any editor that supports integration with a Langauge Server.
 
-## Visual Studio Code
+## Visual Studio Code
+
 There are two extensions that allow integration with C3-LSP:
 
 - **C3 LSP Client extension.**  
