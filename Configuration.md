@@ -1,9 +1,9 @@
 # CLI arguments
 
-- help: "Shows this help")
-- send-crash-reports: Automatically reports crashes to server
-- log-path: Enables logs and sets its filepath
-- debug: Enables debug mode
+- help: Shows available arguments.
+- send-crash-reports: Automatically reports crashes to server.
+- log-path: Enables logs and sets its filepath.
+- debug: Enables debug mode.
 - lang-version: Specify C3 language version.
 - c3c-path: Path where c3c is located.
 - diagnostics-delay: Delay calculation of code diagnostics after modifications in source. In milliseconds, default 2000 ms.
@@ -20,6 +20,8 @@ Schema:
     - enabled: Boolean. Enables Diagnostics feature. c3c path should be either in OS Path or properly configured in `C3.path` configuration.
     - delay: Integer, Optional. Number of milliseconds of delay to recalculate diagnostics. By default 2000.
    
+**Note**
+There's no current way to configure `send-crash-reports`, `log-path` or `debug` settings in `c3lsp.json`.
 
 Example:
 ```
