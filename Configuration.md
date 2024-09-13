@@ -16,6 +16,7 @@ Schema:
     - **version**: String, Optional. C3 compiler version your project uses. Serves to select the correct stdlib symbols table. If omitted, it will use last version lsp knows. 
     - **path**: String, Optional. Path to the C3 compiler you want to use. If omitted, c3c path must be defined in your OS PATH.
     - **stdlib-path**: String, Optional. Path to the sources of the stdlib. Allows to use `Go to Definition/Declaration` on stdlib symbols
+    - **compile-args**: String array. Optional. Extra arguments you want to use when using `c3c build`. You might one to specify this to get diagnostics if your build requires those arguments.
 - Diagnostics
     - enabled: Boolean. Enables Diagnostics feature. c3c path should be either in OS Path or properly configured in `C3.path` configuration.
     - delay: Integer, Optional. Number of milliseconds of delay to recalculate diagnostics. By default 2000.
