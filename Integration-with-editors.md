@@ -4,34 +4,34 @@ Usually your editor/IDE of choice will allow you to configure a Language Server 
 
 The steps to configure your editor/IDE will go along the lines of:
 
-- Download and place on your desired path the c3-lsp binary. https://github.com/pherrymason/c3-lsp/releases
-- Configure your editor/IDE to tell it you want to use a Language server. Somehow you will need to tell him where the c3-lsp binary is located.
+- Download and place on your desired path the `c3lsp` binary. https://github.com/pherrymason/c3-lsp/releases
+- Configure your editor/IDE to tell it you want to use a Language server. Somehow you will need to tell him where the `c3lsp` binary is located.
 
 Following are instructions to configure typical editors/IDE's.
 
 ## Visual Studio Code
 Use the [C3 language extension](https://marketplace.visualstudio.com/items?itemName=tonios2.c3-vscode) located in the Vscode marketplace.  
 This extension will connect to the language server when editing c3 files. 
-It already comes with c3-lsp binaries for Linux, Mac and Windows, so you don't need to install c3-lsp manually. Just be aware that it might not come with the last version. 
+It already comes with `c3lsp` binaries for Linux, Mac and Windows, so you don't need to install `c3lsp` manually. Just be aware that it might not come with the last version. 
 
-If the builtin c3-lsp version is not the last one, you can always download the last server manually and tell the extension to use the server located in the installed path.  
+If the builtin `c3lsp` version is not the last one, you can always download the last server manually and tell the extension to use the server located in the installed path.  
 At the moment of writing this, this extension also includes syntax-highlighting.
 
 
 ### Alternative
-For debugging purposes, this repo includes a simple vscode extension: https://github.com/pherrymason/c3-lsp/releases.  
+For debugging purposes, this repository includes a simple vscode extension: https://github.com/pherrymason/c3-lsp/releases.  
 This extension only includes connection with the language server, and is not available in the vscode marketplace.  
 It does not include c3-lsp binaries, so it requires to specify the installation path.  
 However, it is granted it supports all options featured by the language server.
 
-A way to use the last version of C3-lsp while keeping syntax highlighting could be installing both extensions, disabling c3-lsp in **C3 extension** and enabling it in **C3 LSP Client extension**.  
+A way to use the last version of C3-lsp while keeping syntax highlighting could be installing both extensions, disabling `c3lsp` in **C3 extension** and enabling it in **C3 LSP Client extension**.  
 This way you use can use the specific lsp version you want 
 
 
 ## Sublime Text
 
 The [LSP Package](https://packagecontrol.io/packages/LSP) can be configured to
-work with `c3-lsp`. Add the [syntax highlighting package](https://github.com/c3lang/editor-plugins/tree/main/sublime-text) and configure a LSP client in `Settings` -> `Package Settings` -> `LSP` -> `Settings` like the following:
+work with `c3lsp`. Add the [syntax highlighting package](https://github.com/c3lang/editor-plugins/tree/main/sublime-text) and configure a LSP client in `Settings` -> `Package Settings` -> `LSP` -> `Settings` like the following:
 
 ```yaml
 "clients": {
@@ -62,7 +62,7 @@ local lspconfig = require('lspconfig')
   if not configs.c3_lsp then
 	  configs.c3_lsp = {
 	  	default_config = {
-	  		cmd = { "/path/to/c3-lsp" },
+	  		cmd = { "/path/to/c3lsp" },
 	  		filetypes = { "c3", "c3i" },
 	  		root_dir = function(fname)
 	      		return util.find_git_ancestor(fname)
